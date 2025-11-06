@@ -1,0 +1,125 @@
+.popular {
+  padding: 60px 80px;
+  background: #f9fbff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.popular h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.popular hr {
+  width: 90px;
+  height: 4px;
+  background: #3498db;
+  border: none;
+  margin: 0 auto 40px;
+  border-radius: 3px;
+}
+
+/* Grid for items */
+.popular-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* Item card */
+.popular-item .item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: left;
+}
+
+.popular-item .item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Image */
+.popular-item .item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.popular-item .item:hover img {
+  transform: scale(1.05);
+}
+
+/* Item text */
+.popular-item .item p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #444;
+  margin: 8px 0;
+}
+
+/* Price section */
+.popular-item .item-prices {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+}
+
+.popular-item .item-price-new {
+  font-size: 16px;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+.popular-item .item-price-old {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .popular {
+    padding: 50px 40px;
+  }
+
+  .popular h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .popular {
+    padding: 40px 20px;
+  }
+
+  .popular h1 {
+    font-size: 24px;
+  }
+
+  .popular-item {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .popular h1 {
+    font-size: 20px;
+  }
+
+  .popular-item .item {
+    padding: 14px;
+  }
+
+  .popular-item .item p {
+    font-size: 14px;
+  }
+}

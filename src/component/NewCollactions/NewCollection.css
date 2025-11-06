@@ -1,0 +1,124 @@
+.newCollection {
+  padding: 60px 80px;
+  background: #fdfdfd;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.newCollection h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.newCollection hr {
+  width: 90px;
+  height: 4px;
+  background: #3498db;
+  border: none;
+  margin: 0 auto 40px;
+  border-radius: 2px;
+}
+
+/* Product grid */
+.collections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* Item card styling */
+.collections .item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.collections .item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Product image */
+.collections .item img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.collections .item:hover img {
+  transform: scale(1.06);
+}
+
+/* Product name */
+.collections .item p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  margin: 8px 0;
+}
+
+/* Price section */
+.collections .item-prices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.collections .item-price-new {
+  font-size: 16px;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+.collections .item-price-old {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .newCollection {
+    padding: 50px 40px;
+  }
+
+  .newCollection h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .newCollection {
+    padding: 40px 20px;
+  }
+
+  .newCollection h1 {
+    font-size: 24px;
+  }
+
+  .collections {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .newCollection h1 {
+    font-size: 20px;
+  }
+
+  .collections .item {
+    padding: 14px;
+  }
+
+  .collections .item p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,238 @@
+.cartitem {
+  width: 90%;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.cartitem-format-main {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  padding: 12px 0;
+  background: #f8f8f8;
+  border-radius: 6px;
+}
+
+.cartitem-format {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 14px;
+}
+
+.cartitem-format:hover {
+  background: #fafafa;
+}
+
+.cart-icon-product-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 4px;
+  background: #fff;
+}
+
+.cartitem-quantity {
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  background: #f4f4f4;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: default;
+}
+
+.cartitem span {
+  font-size: 20px;
+  color: #e74c3c;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cartitem span:hover {
+  color: #c0392b;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 5px 0;
+}
+.cartitem-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.remove-btn,
+.add-btn {
+  font-size: 22px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.remove-btn {
+  color: #e74c3c;
+}
+.remove-btn:hover {
+  color: #c0392b;
+}
+
+.add-btn {
+  color: #2ecc71;
+}
+.add-btn:hover {
+  color: #27ae60;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cartitem-format-main,
+  .cartitem-format {
+    grid-template-columns: 1fr 1.5fr 1fr;
+    grid-row-gap: 8px;
+    text-align: left;
+  }
+
+  .cartitem-format-main p:nth-child(n+4),
+  .cartitem-format p:nth-child(n+4) {
+    display: none; /* hide extra columns on mobile */
+  }
+
+  .cart-icon-product-icon {
+    width: 50px;
+    height: 50px;
+  }
+}
+/* ===== Cart Total Section ===== */
+.cartitem-down {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 40px auto;
+  width: 90%;
+  gap: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* Left side - Cart Total */
+.cartitem-total {
+  flex: 1;
+  max-width: 400px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fafafa;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.cartitem-total h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.cartitem-totalitem {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.cartitem-totalitem h3 {
+  font-size: 18px;
+  color: #111;
+}
+
+.cartitem-total hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 10px 0;
+}
+
+.cartitem-total button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #47bcf7;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cartitem-total button:hover {
+  background: #27ae60;
+}
+
+/* Right side - Promo Code */
+.cartitem-promocode {
+  flex: 1;
+  max-width: 400px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.cartitem-promocode p {
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #444;
+}
+
+.cartitem-promobox {
+  display: flex;
+  gap: 10px;
+}
+
+.cartitem-promobox input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.cartitem-promobox button {
+  padding: 10px 16px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cartitem-promobox button:hover {
+  background: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cartitem-down {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cartitem-total,
+  .cartitem-promocode {
+    width: 100%;
+    max-width: 100%;
+  }
+}

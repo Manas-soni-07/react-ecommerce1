@@ -1,0 +1,120 @@
+.relatedproducts {
+  padding: 60px 80px;
+  background: #f9fbff;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.relatedproducts h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.relatedproducts hr {
+  width: 80px;
+  height: 4px;
+  background: #3498db;
+  border: none;
+  margin: 0 auto 40px;
+  border-radius: 2px;
+}
+
+.relatedproduct-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+/* Card Style */
+.relatedproduct-item .item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.relatedproduct-item .item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.relatedproduct-item .item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.relatedproduct-item .item:hover img {
+  transform: scale(1.05);
+}
+
+.relatedproduct-item .item p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #444;
+  margin: 6px 0;
+}
+
+.relatedproduct-item .item-prices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.relatedproduct-item .item-price-new {
+  font-size: 16px;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+.relatedproduct-item .item-price-old {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .relatedproducts {
+    padding: 50px 40px;
+  }
+
+  .relatedproducts h1 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 768px) {
+  .relatedproducts {
+    padding: 40px 20px;
+  }
+
+  .relatedproducts h1 {
+    font-size: 22px;
+  }
+
+  .relatedproduct-item {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .relatedproducts h1 {
+    font-size: 20px;
+  }
+
+  .relatedproduct-item .item {
+    padding: 14px;
+  }
+
+  .relatedproduct-item .item p {
+    font-size: 14px;
+  }
+}

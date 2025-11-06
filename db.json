@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "fcf4",
+      "name": "Manas soni",
+      "email": "manassoninit07@gmail.com",
+      "password": "123q443qwerefs",
+      "agree": true
+    },
+    {
+      "id": "72ab",
+      "name": "werwer",
+      "email": "emol@gmail.com",
+      "password": "aerew214314dsf",
+      "agree": true
+    },
+    {
+      "id": "3640",
+      "name": "werwer",
+      "email": "emol@gmail.com",
+      "password": "sdafef123244",
+      "agree": true
+    },
+    {
+      "id": "ec5d",
+      "name": "werwer",
+      "email": "emol@gmail.com",
+      "password": "adsdfwdfggfdfg 2q3415",
+      "agree": true
+    }
+  ]
+}
